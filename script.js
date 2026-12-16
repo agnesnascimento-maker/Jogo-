@@ -1,37 +1,37 @@
-// lista dos 32 personagens
+// lista dos 32 personagens com fotos reais
 var avatares = [
-  { nome: "Homem-Aranha", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=SpiderMan&backgroundColor=e63946" },
-  { nome: "Miles Morales", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=MilesMorales&backgroundColor=111827" },
-  { nome: "Gwen Stacy", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=SpiderGwen&backgroundColor=ec4899" },
-  { nome: "Homem de Ferro", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=IronMan&backgroundColor=b91c1c" },
-  { nome: "Capitão América", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=CapAmerica&backgroundColor=1d4ed8" },
-  { nome: "Thor", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Thor&backgroundColor=0284c7" },
-  { nome: "Hulk", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Hulk&backgroundColor=15803d" },
-  { nome: "Viúva Negra", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=BlackWidow&backgroundColor=1f2937" },
-  { nome: "Pantera Negra", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=BlackPanther&backgroundColor=312e81" },
-  { nome: "Feiticeira", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Wanda&backgroundColor=991b1b" },
-  { nome: "Deadpool", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Deadpool&backgroundColor=7f1d1d" },
-  { nome: "Mickey", foto: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Mickey&backgroundColor=ffb703" },
-  { nome: "Elsa", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Elsa&backgroundColor=38bdf8" },
-  { nome: "Stitch", foto: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Stitch&backgroundColor=2563eb" },
-  { nome: "Simba", foto: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Simba&backgroundColor=d97706" },
-  { nome: "Moana", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Moana&backgroundColor=0d9488" },
-  { nome: "Buzz", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Buzz&backgroundColor=65a30d" },
-  { nome: "Woody", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Woody&backgroundColor=ca8a04" },
-  { nome: "Mulan", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Mulan&backgroundColor=e11d48" },
-  { nome: "Aladdin", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Aladdin&backgroundColor=7c3aed" },
-  { nome: "Malévola", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Malevola&backgroundColor=581c87" },
-  { nome: "McQueen", foto: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=McQueen&backgroundColor=ef4444" },
-  { nome: "Eleven", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Eleven&backgroundColor=db2777" },
-  { nome: "Mike", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Mike&backgroundColor=1e40af" },
-  { nome: "Dustin", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Dustin&backgroundColor=047857" },
-  { nome: "Lucas", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Lucas&backgroundColor=b45309" },
-  { nome: "Will", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Will&backgroundColor=4f46e5" },
-  { nome: "Max", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Max&backgroundColor=ea580c" },
-  { nome: "Steve", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Steve&backgroundColor=0369a1" },
-  { nome: "Eddie", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Eddie&backgroundColor=111827" },
-  { nome: "Hopper", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Hopper&backgroundColor=78350f" },
-  { nome: "Vecna", foto: "https://api.dicebear.com/9.x/adventurer/svg?seed=Vecna&backgroundColor=450a0a" }
+  { nome: "Homem-Aranha", foto: "fotos/1.png" },
+  { nome: "Miles Morales", foto: "fotos/2.jpg" },
+  { nome: "Gwen Stacy", foto: "fotos/3.jpg" },
+  { nome: "Homem de Ferro", foto: "fotos/4.png" },
+  { nome: "Capitão América", foto: "fotos/5.jpg" },
+  { nome: "Thor", foto: "fotos/6.jpg" },
+  { nome: "Hulk", foto: "fotos/7.png" },
+  { nome: "Viúva Negra", foto: "fotos/8.jpg" },
+  { nome: "Pantera Negra", foto: "fotos/9.png" },
+  { nome: "Feiticeira", foto: "fotos/10.jpg" },
+  { nome: "Deadpool", foto: "fotos/11.png" },
+  { nome: "Mickey", foto: "fotos/12.png" },
+  { nome: "Elsa", foto: "fotos/13.png" },
+  { nome: "Stitch", foto: "fotos/14.svg" },
+  { nome: "Simba", foto: "fotos/15.png" },
+  { nome: "Moana", foto: "fotos/16.jpg" },
+  { nome: "Buzz", foto: "fotos/17.png" },
+  { nome: "Woody", foto: "fotos/18.png" },
+  { nome: "Mulan", foto: "fotos/19.png" },
+  { nome: "Aladdin", foto: "fotos/20.png" },
+  { nome: "Malévola", foto: "fotos/21.png" },
+  { nome: "McQueen", foto: "fotos/22.png" },
+  { nome: "Eleven", foto: "fotos/23.jpg" },
+  { nome: "Darth Vader", foto: "fotos/24.png" },
+  { nome: "Dustin", foto: "fotos/25.jpg" },
+  { nome: "Batman", foto: "fotos/26.jpg" },
+  { nome: "Superman", foto: "fotos/27.png" },
+  { nome: "Mulher-Maravilha", foto: "fotos/28.jpg" },
+  { nome: "Steve", foto: "fotos/29.jpg" },
+  { nome: "Bob Esponja", foto: "fotos/30.svg" },
+  { nome: "Pikachu", foto: "fotos/31.webp" },
+  { nome: "Mario", foto: "fotos/32.png" }
 ];
 
 // perguntas de projetos de software
@@ -77,7 +77,7 @@ function carregarAvatares() {
   for (var i = 0; i < avatares.length; i++) {
     var card = document.createElement("div");
     card.className = "card-avatar";
-    card.innerHTML = '<img src="' + avatares[i].foto + '"><span>' + avatares[i].nome + '</span>';
+    card.innerHTML = '<img src="' + avatares[i].foto + '" onerror="this.src=\'https://ui-avatars.com/api/?name=' + avatares[i].nome + '&background=e63946&color=fff\'"><span>' + avatares[i].nome + '</span>';
     card.setAttribute("data-index", i);
 
     card.onclick = function() {
@@ -129,7 +129,6 @@ function ativarBotoes() {
     mostrarTela("telaEntrada");
   };
 
-  // senha do professor é 1234
   document.getElementById("btnEntrarAdmin").onclick = function() {
     var tipo = document.getElementById("selectUsuario").value;
     var senha = document.getElementById("inputSenha").value;
@@ -248,7 +247,6 @@ function salvarProgresso() {
     });
   }
 
-  // ordena quem tem mais pontos para ficar em cima
   for (var i = 0; i < listaJogadores.length; i++) {
     for (var j = i + 1; j < listaJogadores.length; j++) {
       if (listaJogadores[j].pontos > listaJogadores[i].pontos) {
@@ -277,7 +275,7 @@ function atualizarRanking() {
     lista.innerHTML +=
       '<div class="item-ranking' + destaque + '">' +
         '<strong>' + (i + 1) + 'º</strong>' +
-        '<img src="' + jog.foto + '">' +
+        '<img src="' + jog.foto + '" onerror="this.src=\'https://ui-avatars.com/api/?name=' + jog.nome + '&background=e63946&color=fff\'">' +
         '<div class="info-jogador">' +
           '<strong>' + jog.nome + '</strong>' +
           '<small>Fase ' + jog.fase + '/20</small>' +
@@ -333,3 +331,4 @@ function tocarSomVitoria() {
   var som = new Audio("https://assets.mixkit.co/active_storage/sfx/2019/2019-preview.mp3");
   som.play();
 }
+
