@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missão: Projetos de Software</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO DO JOGO -->
+  <header class="topo">
+    <div class="titulo-jogo">🕷️ PROJETOS DE SOFTWARE</div>
+    <button id="btnAdmin" class="btn-topo">Área do Professor</button>
+  </header>
+
+  <!-- TELA 1: ENTRADA DO JOGADOR -->
+  <section id="telaEntrada" class="tela ativa">
+    <div class="caixa-hq">
+      <h1>ENTRAR NA MISSÃO</h1>
+      <p class="subtitulo">Coloque seu nome e escolha um dos 32 personagens!</p>
+
+      <label for="inputNome">Seu Nome:</label>
+      <input type="text" id="inputNome" placeholder="Digite seu nome..." maxlength="18">
+
+      <div class="info-avatar">
+        <span>Escolha sua foto (32 opções):</span>
+        <strong id="nomeAvatarEscolhido">Nenhum</strong>
+      </div>
+
+      <!-- Grade onde o JS coloca as 32 fotos -->
+      <div id="gradeAvatares" class="grade-avatares"></div>
+
+      <button id="btnComecar" class="btn-principal">JOGAR AGORA ▶</button>
+    </div>
+  </section>
+
+  <!-- TELA 2: O JOGO (20 FASES + PLACAR AO VIVO) -->
+  <section id="telaJogo" class="tela">
+    <div class="area-jogo">
+
+      <!-- CAIXA DAS PERGUNTAS -->
+      <div class="caixa-hq">
+        <div class="barra-status">
+          <span id="textoFase" class="etiqueta-azul">FASE 1 / 20</span>
+          <span id="textoPontos" class="etiqueta-amarela">0 PTS</span>
+        </div>
+
+        <h2 id="textoPergunta">Pergunta vai aparecer aqui...</h2>
+
+        <div id="listaOpcoes" class="lista-opcoes"></div>
+
+        <p id="mensagemFeedback" class="feedback"></p>
+      </div>
+
+      <!-- PLACAR AO VIVO (FOTOS SUBINDO E DESCENDO) -->
+      <div class="caixa-hq">
+        <h3>🏆 RANKING AO VIVO</h3>
+        <p class="dica">Acertou = Sobe | Errou = Desce</p>
+        <div id="listaRanking" class="lista-ranking"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TELA 3: LOGIN DO PROFESSOR / ADMIN -->
+  <section id="telaLoginAdmin" class="tela">
+    <div class="caixa-hq caixa-pequena">
+      <h2>🔒 ACESSO RESTRITO</h2>
+      <p class="subtitulo">Apenas para o Professor e o Criador do jogo.</p>
+
+      <label for="selectUsuario">Quem está entrando?</label>
+      <select id="selectUsuario">
+        <option value="Professor">Professor(a)</option>
+        <option value="Administrador">Administrador (Você)</option>
+      </select>
+
+      <label for="inputSenha">Senha (padrão: 1234):</label>
+      <input type="password" id="inputSenha" placeholder="Digite a senha...">
+
+      <div class="botoes-duplos">
+        <button id="btnVoltarAdmin" class="btn-secundario">Voltar</button>
+        <button id="btnEntrarAdmin" class="btn-principal">Entrar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TELA 4: PAINEL DO PROFESSOR / ADMIN -->
+  <section id="telaPainelAdmin" class="tela">
+    <div class="caixa-hq">
+      <div class="topo-admin">
+        <div>
+          <h2>📊 PAINEL DA TURMA</h2>
+          <p id="textoAdminLogado">Logado como: Professor</p>
+        </div>
+        <div class="botoes-duplos">
+          <button id="btnZerarTudo" class="btn-perigo">Zerar Jogo</button>
+          <button id="btnSairPainel" class="btn-secundario">Sair</button>
+        </div>
+      </div>
+
+      <table class="tabela-admin">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Aluno</th>
+            <th>Fase</th>
+            <th>Pontos</th>
+          </tr>
+        </thead>
+        <tbody id="corpoTabelaAdmin"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TELA 5: PÓDIO FINAL (1º, 2º E 3º LUGAR) -->
+  <section id="telaPodio" class="tela">
+    <div class="caixa-hq texto-centro">
+      <h1>🎉 FIM DE JOGO! 🎉</h1>
+
+      <!-- Mensagem especial do 1º lugar -->
+      <div id="mensagemCampea" class="faixa-campea"></div>
+
+      <div class="podio">
+        <!-- 2º Lugar -->
+        <div class="lugar segundo">
+          <img id="img2" src="" alt="2º">
+          <p id="nome2">-</p>
+          <span id="pts2">0 pts</span>
+          <div class="bloco">2º</div>
+        </div>
+
+        <!-- 1º Lugar -->
+        <div class="lugar primeiro">
+          <div class="coroa">👑</div>
+          <img id="img1" src="" alt="1º">
+          <p id="nome1">-</p>
+          <span id="pts1">0 pts</span>
+          <div class="bloco">1º</div>
+        </div>
+
+        <!-- 3º Lugar -->
+        <div class="lugar terceiro">
+          <img id="img3" src="" alt="3º">
+          <p id="nome3">-</p>
+          <span id="pts3">0 pts</span>
+          <div class="bloco">3º</div>
+        </div>
+      </div>
+
+      <div class="botoes-duplos">
+        <button id="btnMusica" class="btn-principal">🎵 Tocar Música</button>
+        <button id="btnInicio" class="btn-secundario">Início</button>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
