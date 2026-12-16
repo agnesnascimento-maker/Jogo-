@@ -1,26 +1,19 @@
-// ==========================================
-// BANCO DE DADOS DO JOGO (BACKEND.JS)
-// ==========================================
-
-// Nome da "gaveta" onde os dados ficam salvos no navegador
+// nome da gaveta onde os dados ficam salvos
 var NOME_BANCO = "jogadores_projeto";
 
-// 1. Função para SALVAR a lista de jogadores no banco
+// salva a lista de jogadores no navegador
 function salvarNoBanco(lista) {
-  // Transforma a lista em texto e guarda no navegador
   var texto = JSON.stringify(lista);
   localStorage.setItem(NOME_BANCO, texto);
 }
 
-// 2. Função para BUSCAR os jogadores salvos no banco
+// busca os jogadores salvos no navegador
 function buscarDoBanco() {
   var salvo = localStorage.getItem(NOME_BANCO);
 
-  // Se já tiver jogadores salvos, devolve a lista
   if (salvo != null) {
     return JSON.parse(salvo);
   } else {
-    // Se estiver vazio, cria 3 jogadores de exemplo para testar o ranking
     var exemplo = [
       { nome: "Miles", foto: avatares[1].foto, fase: 5, pontos: 300 },
       { nome: "Eleven", foto: avatares[22].foto, fase: 3, pontos: 200 },
@@ -30,7 +23,7 @@ function buscarDoBanco() {
   }
 }
 
-// 3. Função para APAGAR tudo do banco (quando o professor clica em Zerar)
+// apaga os dados quando o professor zera o jogo
 function limparBanco() {
   localStorage.removeItem(NOME_BANCO);
 }

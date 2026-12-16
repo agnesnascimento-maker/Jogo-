@@ -14,3 +14,4 @@ Trabalho desenvolvido para a disciplina de **Projetos de Software**. É um jogo 
 - `style.css` - Cores, bordas e visual estilo quadrinhos.
 - `script.js` - Lógica das perguntas, pontuação, ranking e pódio.
 - `backend.js` - Funções para salvar e carregar os dados dos jogadores.
+

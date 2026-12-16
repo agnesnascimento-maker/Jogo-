@@ -5,7 +5,6 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* FUNDO AZUL MODERNO COM EFEITO PONTILHADO ESTILO QUADRINHOS (ARANHAVERSO) */
 body {
   background-color: #09152b;
   background-image: 
@@ -16,7 +15,6 @@ body {
   min-height: 100vh;
 }
 
-/* BARRA SUPERIOR */
 .topo {
   background: #e63946;
   border-bottom: 4px solid #000000;
@@ -44,7 +42,6 @@ body {
   box-shadow: 3px 3px 0px #000000;
 }
 
-/* TELAS */
 .tela {
   display: none;
   max-width: 950px;
@@ -56,7 +53,6 @@ body {
   display: block;
 }
 
-/* CAIXA ESTILO QUADRINHOS COM BORDA PRETA E SOMBRA DESLOCADA */
 .caixa-hq {
   background: #132240;
   border: 4px solid #000000;
@@ -102,7 +98,6 @@ input, select {
   font-size: 1rem;
 }
 
-/* GRADE DE 32 AVATARES */
 .info-avatar {
   display: flex;
   justify-content: space-between;
@@ -161,7 +156,6 @@ input, select {
   text-overflow: ellipsis;
 }
 
-/* BOTÕES ESTILO HQ */
 .btn-principal, .btn-secundario, .btn-perigo {
   width: 100%;
   padding: 14px;
@@ -200,7 +194,6 @@ input, select {
   gap: 10px;
 }
 
-/* TELA DO JOGO */
 .area-jogo {
   display: grid;
   grid-template-columns: 1.5fr 1fr;
@@ -279,7 +272,6 @@ input, select {
   min-height: 24px;
 }
 
-/* RANKING AO VIVO */
 .dica {
   font-size: 0.8rem;
   color: #00b4d8;
@@ -336,7 +328,6 @@ input, select {
   color: #ffb703;
 }
 
-/* TABELA ADMIN */
 .topo-admin {
   display: flex;
   justify-content: space-between;
@@ -363,7 +354,6 @@ input, select {
   background: #e63946;
 }
 
-/* PÓDIO FINAL */
 .texto-centro {
   text-align: center;
 }

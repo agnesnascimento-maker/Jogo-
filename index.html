@@ -28,7 +28,6 @@
         <strong id="nomeAvatarEscolhido">Nenhum</strong>
       </div>
 
-      <!-- Grade onde o JS coloca as 32 fotos -->
       <div id="gradeAvatares" class="grade-avatares"></div>
 
       <button id="btnComecar" class="btn-principal">JOGAR AGORA ▶</button>
@@ -39,7 +38,6 @@
   <section id="telaJogo" class="tela">
     <div class="area-jogo">
 
-      <!-- CAIXA DAS PERGUNTAS -->
       <div class="caixa-hq">
         <div class="barra-status">
           <span id="textoFase" class="etiqueta-azul">FASE 1 / 20</span>
@@ -53,7 +51,6 @@
         <p id="mensagemFeedback" class="feedback"></p>
       </div>
 
-      <!-- PLACAR AO VIVO (FOTOS SUBINDO E DESCENDO) -->
       <div class="caixa-hq">
         <h3>🏆 RANKING AO VIVO</h3>
         <p class="dica">Acertou = Sobe | Errou = Desce</p>
@@ -72,7 +69,7 @@
       <label for="selectUsuario">Quem está entrando?</label>
       <select id="selectUsuario">
         <option value="Professor">Professor(a)</option>
-        <option value="Administrador">Administrador (Você)</option>
+        <option value="Administrador">Administrador (Criador)</option>
       </select>
 
       <label for="inputSenha">Senha (padrão: 1234):</label>
@@ -118,11 +115,9 @@
     <div class="caixa-hq texto-centro">
       <h1>🎉 FIM DE JOGO! 🎉</h1>
 
-      <!-- Mensagem especial do 1º lugar -->
       <div id="mensagemCampea" class="faixa-campea"></div>
 
       <div class="podio">
-        <!-- 2º Lugar -->
         <div class="lugar segundo">
           <img id="img2" src="" alt="2º">
           <p id="nome2">-</p>
@@ -130,7 +125,6 @@
           <div class="bloco">2º</div>
         </div>
 
-        <!-- 1º Lugar -->
         <div class="lugar primeiro">
           <div class="coroa">👑</div>
           <img id="img1" src="" alt="1º">
@@ -139,7 +133,6 @@
           <div class="bloco">1º</div>
         </div>
 
-        <!-- 3º Lugar -->
         <div class="lugar terceiro">
           <img id="img3" src="" alt="3º">
           <p id="nome3">-</p>
@@ -155,6 +148,7 @@
     </div>
   </section>
 
-  <script type="module" src="script.js"></script>
+  <script src="backend.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
