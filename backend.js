@@ -1,13 +1,10 @@
-// nome da gaveta onde os dados ficam salvos
 var NOME_BANCO = "jogadores_projeto";
 
-// salva a lista de jogadores no navegador
 function salvarNoBanco(lista) {
   var texto = JSON.stringify(lista);
   localStorage.setItem(NOME_BANCO, texto);
 }
 
-// busca os jogadores salvos no navegador
 function buscarDoBanco() {
   var salvo = localStorage.getItem(NOME_BANCO);
 
@@ -23,7 +20,6 @@ function buscarDoBanco() {
   }
 }
 
-// apaga os dados quando o professor zera o jogo
 function limparBanco() {
   localStorage.removeItem(NOME_BANCO);
 }

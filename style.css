@@ -17,7 +17,6 @@ body {
   overflow-x: hidden;
 }
 
-/* TOPO DO JOGO */
 .topo {
   background: #e63946;
   border-bottom: 4px solid #000000;
@@ -47,7 +46,6 @@ body {
   white-space: nowrap;
 }
 
-/* TELAS (MODO COMPUTADOR PADRÃO) */
 .tela {
   display: none;
   max-width: 1050px;
@@ -101,7 +99,7 @@ input, select {
   border-radius: 8px;
   background: #09152b;
   color: #ffffff;
-  font-size: 16px; /* Evita zoom automático no celular ao digitar */
+  font-size: 16px;
 }
 
 .info-avatar {
@@ -115,7 +113,6 @@ input, select {
   color: #ffb703;
 }
 
-/* GRADE DE AVATARES (8 colunas no PC, adapta no celular) */
 .grade-avatares {
   display: grid;
   grid-template-columns: repeat(8, 1fr);
@@ -166,7 +163,6 @@ input, select {
   text-overflow: ellipsis;
 }
 
-/* BOTÕES */
 .btn-principal, .btn-secundario, .btn-perigo {
   width: 100%;
   padding: 14px;
@@ -185,27 +181,15 @@ input, select {
   box-shadow: 2px 2px 0px #000000;
 }
 
-.btn-principal {
-  background: #e63946;
-  color: #ffffff;
-}
-
-.btn-secundario {
-  background: #00b4d8;
-  color: #000000;
-}
-
-.btn-perigo {
-  background: #ffb703;
-  color: #000000;
-}
+.btn-principal { background: #e63946; color: #ffffff; }
+.btn-secundario { background: #00b4d8; color: #000000; }
+.btn-perigo { background: #ffb703; color: #000000; }
 
 .botoes-duplos {
   display: flex;
   gap: 12px;
 }
 
-/* ÁREA DO JOGO (Lado a lado no PC) */
 .area-jogo {
   display: grid;
   grid-template-columns: 1.6fr 1fr;
@@ -272,7 +256,6 @@ input, select {
   min-height: 24px;
 }
 
-/* RANKING */
 .dica {
   font-size: 0.82rem;
   color: #00b4d8;
@@ -330,7 +313,6 @@ input, select {
   color: #ffb703;
 }
 
-/* PAINEL DO PROFESSOR */
 .topo-admin {
   display: flex;
   justify-content: space-between;
@@ -357,7 +339,6 @@ input, select {
   background: #e63946;
 }
 
-/* PÓDIO FINAL */
 .texto-centro {
   text-align: center;
 }
@@ -432,71 +413,25 @@ input, select {
 .segundo .bloco { height: 85px; background: #00b4d8; }
 .terceiro .bloco { height: 65px; background: #e63946; color: #fff; }
 
-/* ==========================================
-   MODO CELULAR E TABLET (RESPONSIVO)
-   ========================================== */
+/* RESPONSIVO CELULAR */
 @media (max-width: 850px) {
-  .area-jogo {
-    grid-template-columns: 1fr; /* Ranking vai para baixo das perguntas */
-  }
-
-  .grade-avatares {
-    grid-template-columns: repeat(4, 1fr); /* 4 personagens por linha no celular */
-  }
+  .area-jogo { grid-template-columns: 1fr; }
+  .grade-avatares { grid-template-columns: repeat(4, 1fr); }
 }
 
 @media (max-width: 480px) {
-  .topo {
-    padding: 12px 14px;
-  }
-
-  .titulo-jogo {
-    font-size: 1rem;
-  }
-
-  .btn-topo {
-    padding: 6px 10px;
-    font-size: 0.82rem;
-  }
-
-  .tela {
-    margin: 15px auto;
-    padding: 0 10px;
-  }
-
-  .caixa-hq {
-    padding: 16px;
-    box-shadow: 5px 5px 0px #00b4d8;
-  }
-
+  .topo { padding: 12px 14px; }
+  .titulo-jogo { font-size: 1rem; }
+  .btn-topo { padding: 6px 10px; font-size: 0.82rem; }
+  .tela { margin: 15px auto; padding: 0 10px; }
+  .caixa-hq { padding: 16px; box-shadow: 5px 5px 0px #00b4d8; }
   h1 { font-size: 1.35rem; }
   h2 { font-size: 1.15rem; }
-
-  .grade-avatares {
-    grid-template-columns: repeat(3, 1fr); /* 3 personagens grandes no celular pequeno */
-    gap: 8px;
-  }
-
-  .card-avatar img {
-    width: 46px;
-    height: 46px;
-  }
-
-  .botoes-duplos {
-    flex-direction: column; /* Botões ficam um embaixo do outro no celular */
-  }
-
-  .podio {
-    gap: 8px;
-  }
-
-  .lugar {
-    width: 92px;
-  }
-
-  .tabela-admin th, .tabela-admin td {
-    padding: 7px 5px;
-    font-size: 0.82rem;
-  }
+  .grade-avatares { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .card-avatar img { width: 46px; height: 46px; }
+  .botoes-duplos { flex-direction: column; }
+  .podio { gap: 8px; }
+  .lugar { width: 92px; }
+  .tabela-admin th, .tabela-admin td { padding: 7px 5px; font-size: 0.82rem; }
 }
 
